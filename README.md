@@ -80,6 +80,10 @@ cargo build --release
 
 ---
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/smriti-aa-smriti).
+
 ## MCP Server
 
 Start with `smriti mcp`. Agents communicate via JSON-RPC 2.0 over stdio.
